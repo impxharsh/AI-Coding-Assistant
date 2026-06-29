@@ -1,0 +1,42 @@
+
+  body {
+    font-family: sans-serif;
+    padding: 16px;
+    width: 280px;
+  }
+  h3 {
+    margin: 0 0 12px;
+    font-size: 15px;
+  }
+  label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    font-size: 13px;
+  }
+  input {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+  }
+  #saveBtn {
+    width: 100%;
+    padding: 8px;
+    background: #6c5ce7;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  button:hover {
+    background: #5a4bd1;
+  }
+  #status {
+    margin-top: 10px;
+    font-size: 12px;
+    min-height: 14px;
+  }
